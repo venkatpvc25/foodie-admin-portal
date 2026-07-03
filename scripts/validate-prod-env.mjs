@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
-const envPath = resolve(process.cwd(), '.env.production');
+const envPath = resolve(process.cwd(), '.env.prod');
 
 function parseEnv(content) {
   return Object.fromEntries(
@@ -28,7 +28,7 @@ const apiBaseUrl = (process.env.VITE_API_BASE_URL ?? fileEnv.VITE_API_BASE_URL ?
 const placeholderHosts = ['api.your-domain.com', 'localhost', '127.0.0.1'];
 
 if (!apiBaseUrl) {
-  console.error('Production build requires VITE_API_BASE_URL. Set it in .env.production or your deploy environment.');
+  console.error('Production build requires VITE_API_BASE_URL. Set it in .env.prod or your deploy environment.');
   process.exit(1);
 }
 

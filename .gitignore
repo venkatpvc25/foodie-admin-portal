@@ -15,8 +15,6 @@ vite.config.d.ts
 .env
 .env.*
 .env.local
-!.env.example
-!.env.*.example
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*

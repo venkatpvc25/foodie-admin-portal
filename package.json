@@ -4,11 +4,11 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
+    "dev": "vite --host 0.0.0.0 --mode dev",
     "build": "npm run build:prod",
-    "build:dev": "tsc -b && vite build --mode development",
-    "build:prod": "node scripts/validate-prod-env.mjs && tsc -b && vite build --mode production",
-    "preview": "vite preview --host 0.0.0.0"
+    "build:dev": "tsc -b && vite build --mode dev",
+    "build:prod": "node scripts/validate-prod-env.mjs && tsc -b && vite build --mode prod",
+    "preview": "vite preview --host 0.0.0.0 --mode prod"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^4.3.4",

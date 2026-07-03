@@ -2,24 +2,17 @@
 
 ## Environment Files
 
-Create local env files from the tracked examples:
+Use only these two local env files:
 
 ```sh
-cp .env.development.example .env.development
-cp .env.production.example .env.production
-```
-
-Use these values:
-
-```sh
-# .env.development
+# .env.dev
 VITE_API_BASE_URL=http://localhost:8080
 
-# .env.production
+# .env.prod
 VITE_API_BASE_URL=https://your-real-api-domain.com
 ```
 
-Do not commit `.env.development` or `.env.production`. They are intentionally ignored by Git.
+Do not commit `.env.dev` or `.env.prod`. They are intentionally ignored by Git.
 
 ## Commands
 
@@ -36,7 +29,7 @@ npm run preview
 ## Production Checklist
 
 - Backend API is deployed and reachable over HTTPS.
-- `.env.production` or the hosting provider env contains `VITE_API_BASE_URL=https://your-real-api-domain.com`.
+- `.env.prod` or the hosting provider env contains `VITE_API_BASE_URL=https://your-real-api-domain.com`.
 - Backend CORS allows the admin portal domain.
 - Admin login user exists in the backend with `ADMIN` role.
 - Build output from `dist/` is hosted as a static site.
